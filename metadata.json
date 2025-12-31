@@ -1,0 +1,7 @@
+{
+  "name": "JK EucaScan - Eucalyptus Health Monitor",
+  "description": "Professional tool for identifying diseases and nutrient deficiencies in Eucalyptus species using AI vision. Capture images of leaves, bark, or stems to get instant diagnostics and management practices.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
